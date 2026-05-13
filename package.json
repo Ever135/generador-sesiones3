@@ -1,0 +1,13 @@
+// package.json
+{
+  "name": "generador-sesiones",
+  "version": "1.0.0",
+  "main": "generarSesion.js",
+  "scripts": {
+    "start": "node generarSesion.js"
+  },
+  "dependencies": {
+    "docx": "^9.0.0",
+    "fs-extra": "^11.2.0"
+  }
+}
